@@ -21,7 +21,7 @@ def banner():
 ██║ ╚═╝ ██║███████╗╚█████╔╝██║  ██║╚███╔███╔╝██║  ██║
 ╚═╝     ╚═╝╚══════╝ ╚════╝ ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝
 """ + W)
-    print(G + "   >>> ML & FF Account Simulator <<<" + W)
+    print(G + "   >>> ML & FF Account Hacking <<<" + W)
     print(Y + "   Author : MasJawa" + W)
     print(Y + "   IG     : fendipendol65\n" + W)
 
